@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💥 உனக்காக ஒரு மாஸ் சர்ப்ரைஸ்! 💥</title>
+    <style>
+        /* 1. மாஸ் கலர்ஃபுல் பின்னணி */
+        body {
+            background: linear-gradient(45deg, #12c2e9, #c471ed, #f64f59);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 2. கார்டு டிசைன் (Mass Zoom Effect) */
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 25px;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            width: 85%;
+            max-width: 400px;
+            animation: massPop 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 4px solid #ffffff;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* 3. சினிமா டைட்டில் போன்ற தங்கம் & சிவப்பு கலந்த எழுத்துக்கள் */
+        h1 {
+            background: linear-gradient(45deg, #ff007f, #ff7b00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.3;
+            filter: drop-shadow(3px 3px 2px rgba(0,0,0,0.15));
+        }
+
+        p {
+            font-size: 1.4rem;
+            color: #2c3e50;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+
+        /* 4. எரியும் நெருப்பு போன்ற ஓடும் பெயர் பலகை */
+        .running-name {
+            font-size: 1.8rem;
+            color: #ffffff;
+            font-weight: bold;
+            background: linear-gradient(90deg, #fc4a1a, #f7b733);
+            padding: 12px;
+            border-radius: 50px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            border: 3px solid #ffffff;
+        }
+
+        /* 5. பின்னணியில் பறக்கும் பலூன்கள் & பட்டாசு அனிமேஷன் */
+        .emoji-floater {
+            position: absolute;
+            bottom: -100px;
+            font-size: 2.5rem;
+            animation: floatUp 6s linear infinite;
+            opacity: 0;
+            z-index: 1;
+        }
+
+        @keyframes floatUp {
+            0% { bottom: -100px; opacity: 1; transform: translateX(0) rotate(0deg); }
+            50% { transform: translateX(50px) rotate(180deg); }
+            100% { bottom: 100vh; opacity: 0; transform: translateX(-50px) rotate(360deg); }
+        }
+
+        @keyframes massPop {
+            0% { transform: scale(0.3); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ஜாவாஸ்கிரிப்ட் மிரட்டல் பாப்-அப் மெசேஜ்கள் -->
+    <script>
+        alert("🚨 ALERT: உங்கள் மொபைல் சிஸ்டம் ஹேக் செய்யப்படுகிறது... 😈");
+        alert("ஹாஹா.. பயந்தியா மாப்ள! உனக்கு ஒரு சர்ப்ரைஸ்... க்ளிக் 'OK' ! 😂👇");
+        alert("👑 எங்கள் குழுவின் மாஸ் நாயகனுக்கு... ✨");
+    </script>
+
+    <!-- பின்னணியில் பறக்கவிடப்படும் எமோஜிகள் (Mass Effect) -->
+    <div class="emoji-floater" style="left: 5%; animation-delay: 0s;">🎈</div>
+    <div class="emoji-floater" style="left: 20%; animation-delay: 2s;">🎉</div>
+    <div class="emoji-floater" style="left: 40%; animation-delay: 1s;">🎂</div>
+    <div class="emoji-floater" style="left: 60%; animation-delay: 3.5s;">🔥</div>
+    <div class="emoji-floater" style="left: 80%; animation-delay: 1.5s;">🎈</div>
+    <div class="emoji-floater" style="left: 95%; animation-delay: 2.5s;">👑</div>
+
+    <!-- மாஸ் பெயர் சுருள் -->
+    <div style="width: 85%; max-width: 400px; position: relative; z-index: 10;">
+        <marquee class="running-name" behavior="scroll" direction="left" scrollamount="10">
+            👑 ஹாப்பி பர்த்டே தலைவா! 🎉 நீ டான்டா இந்த குரூப்புக்கு! 🎁 வாழ்க வளமுடன்! 🔥
+        </marquee>
+    </div>
+
+    <!-- முக்கிய வாழ்த்துப் பகுதி -->
+    <div class="container">
+        <h1>நெஞ்சம் நிறைந்த பிறந்தநாள் நல்வாழ்த்துகள்! 👑</h1>
+        <p>இன்று போல் என்றும் மாஸாகவும் மகிழ்ச்சியாகவும் வாழ வாழ்த்துகிறேன்! 🥳</p>
+        <p style="font-size: 3rem; margin: 15px 0 0 0; filter: drop-shadow(0 5px 5px rgba(0,0,0,0.2));">🔥👑🎂🎉</p>
+    </div>
+
+</body>
+</html>
